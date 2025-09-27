@@ -1,0 +1,36 @@
+.main-container {
+  width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.main-container input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.main-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.main-container li {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.main-container li:hover {
+  background-color: #f0f0f0;
+}
+
+@media (max-width: 650px) {
+  .main-container {
+    width: 90%;
+    padding: 15px;
+  }
+}

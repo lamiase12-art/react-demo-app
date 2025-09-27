@@ -1,0 +1,40 @@
+.detail-container {
+  width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.detail-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.detail-container p {
+  margin: 8px 0;
+  font-size: 16px;
+}
+
+.detail-container button {
+  padding: 10px 20px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #007bff;
+  color: #fff;
+  cursor: pointer;
+}
+
+.detail-container button:hover {
+  background-color: #0056b3;
+}
+
+@media (max-width: 650px) {
+  .detail-container {
+    width: 90%;
+    padding: 15px;
+  }
+}
