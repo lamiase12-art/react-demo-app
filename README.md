@@ -1,70 +1,81 @@
-# Getting Started with Create React App
+# React Demo App – Technical Interview Task
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Author:** Lamia Sehli
 
-## Available Scripts
+## Description
+A simple React web application with Login, Main, and Detail pages.  
+Used for technical interview assessment demonstrating: React Hooks, API integration, routing, and clean UI design.
 
-In the project directory, you can run:
+## Pages
 
-### `npm start`
+### 1. Login Page
+- Input fields: phone number (validated to start with +254) and password (min 6 characters)  
+- Mock login logic, redirects to Main Page on success  
+- Shows error messages for invalid input  
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 2. Main Page
+- Displays a list of users fetched from JSONPlaceholder API  
+- Search bar filters the list dynamically  
+- Clicking a user navigates to Detail Page  
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 3. Detail Page
+- Displays detailed information about selected user  
+- Button to navigate back to Main Page  
 
-### `npm test`
+## Technologies Used
+- React.js (Functional Components & Hooks)  
+- React Router for routing  
+- LocalStorage for login state  
+- Fetch API for data retrieval  
+- CSS for responsive styling  
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## File Structure
+react-demo-app/
+├─ public/
+├─ src/
+│ ├─ pages/
+│ │ ├─ LoginPage.jsx
+│ │ ├─ MainPage.jsx
+│ │ └─ DetailPage.jsx
+│ ├─ styles/
+│ │ ├─ LoginPage.css
+│ │ ├─ MainPage.css
+│ │ └─ DetailPage.css
+│ ├─ App.js
+│ ├─ index.js
+│ └─ reportWebVitals.js
+├─ .gitignore
+├─ package.json
+├─ package-lock.json
+└─ README.md
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Installation & Setup
+```bash
+# Navigate to the project folder
+cd react-demo-app
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Install dependencies
+npm install
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Start the development server
+npm start
 
-### `npm run eject`
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Open http://localhost:3000
+ to view the app.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Testing
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Unit testing can be done using Jest and React Testing Library.
+Example test file: App.test.js
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+npm test
 
-## Learn More
+Notes
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Responsive design for mobile and desktop
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+LocalStorage maintains login state
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Simple and clean UI for easy user interaction
